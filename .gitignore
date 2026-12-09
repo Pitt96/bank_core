@@ -1,0 +1,61 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+# ==========================================
+# ENVIRONMENT VARIABLES
+# ==========================================
+config/.env
+config/.env.*
+!config/.env.example
+
+# ==========================================
+# DOCKER / DATABASE DATA
+# ==========================================
+
+# Local Docker volumes (if created inside the project)
+docker/volumes/
+
+# PostgreSQL
+docker/postgres_data/
+
+# MongoDB
+docker/mongodb_data/
+
+# ==========================================
+# TEMPORARY FILES
+# ==========================================
+*.tmp
+*.temp
+*.swp
+*.bak
