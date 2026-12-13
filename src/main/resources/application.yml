@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: bank_core
+
+  datasource:
+    url: jdbc:postgresql://localhost:5433/banking_core
+    username: ${POSTGRES_APP_USER}
+    password: ${POSTGRES_APP_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  mongodb:
+    uri: ${MONGODB_URI}
+
+server:
+  port: 8080
